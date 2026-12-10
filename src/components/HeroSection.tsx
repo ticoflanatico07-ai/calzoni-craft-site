@@ -1,5 +1,5 @@
 import heroPizza from "@/assets/hero-pizza.webp";
-import logoCalzoni from "@/assets/logo-calzoni-novembro-azul.webp";
+import logoCalzoni from "@/assets/logo-calzoni-natal.webp";
 import cupomFidelidade from "@/assets/cupom-fidelidade.webp";
 import { trackOrderClick } from "@/lib/analytics";
 import { ANOTAAI_LINK } from "@/lib/constants";
