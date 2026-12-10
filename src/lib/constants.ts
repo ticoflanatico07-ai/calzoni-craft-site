@@ -1,6 +1,14 @@
 export const WHATSAPP_NUMBER = "5593992079482";
 export const PHONE_DISPLAY = "(93) 99207-9482";
 
+export const BUSINESS_HOURS = {
+  openDays: [2, 3, 4, 5, 6, 0],
+  closedDay: 1,
+  openDaysLabel: "Terça a domingo",
+  closedDayLabel: "Segunda-feira",
+  openingTime: "19h",
+  closingTime: "23h",
+} as const;
 
 /** Cardápio digital (Anota Aí) usado nos botões "Peça Agora" */
 export const ANOTAAI_LINK = "https://pedido.anota.ai/loja/anotaai-calzoni-pizzaria?f=msa";

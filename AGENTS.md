@@ -1,1 +1,2 @@
 - AI calls live in Lovable Cloud edge functions (supabase/functions); menu list for recommendations lives in recomendar-pizza/index.ts — keeps the key server-side.
+- Keep the contact section's weekly schedule in BUSINESS_HOURS in src/lib/constants.ts so the displayed schedule and business-rule tests share one source.

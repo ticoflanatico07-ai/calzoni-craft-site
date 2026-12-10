@@ -1,5 +1,5 @@
 import { MapPin, Clock } from "lucide-react";
-import { getWhatsAppLink, PHONE_DISPLAY } from "@/lib/constants";
+import { BUSINESS_HOURS, getWhatsAppLink, PHONE_DISPLAY } from "@/lib/constants";
 
 const WhatsAppLogo = ({ className = "w-6 h-6" }: { className?: string }) => (
   <svg viewBox="0 0 24 24" className={className} fill="currentColor">
@@ -37,8 +37,8 @@ const contactItems = [
     title: "⏰ Horário",
     content: (
       <p className="font-body text-muted-foreground text-sm leading-relaxed">
-        🗓️ Quarta à segunda: 19h às 23h<br />
-        ❌ Terça-feira: Fechado
+        🗓️ {BUSINESS_HOURS.openDaysLabel}: {BUSINESS_HOURS.openingTime} às {BUSINESS_HOURS.closingTime}<br />
+        ❌ {BUSINESS_HOURS.closedDayLabel}: Fechado
       </p>
     ),
   },
