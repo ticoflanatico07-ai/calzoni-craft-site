@@ -1,3 +1,4 @@
+import MediaCarousel from "@/components/MediaCarousel";
 import qrcodeAvaliacao from "@/assets/qrcode-avaliacao.png";
 import r1 from "@/assets/reviews/r1.jpeg";
 import r2 from "@/assets/reviews/r2.jpeg";
@@ -25,45 +26,24 @@ const reviews = [
 
 const AboutSection = () => {
   return (
-    <section id="sobre" className="py-24 bg-secondary">
+    <section id="avaliacoes" className="py-14 md:py-20 bg-secondary">
       <div className="container mx-auto px-6">
         <div className="text-center mb-8">
-          <p className="font-display text-2xl md:text-3xl font-bold text-foreground">
-            O que estão falando da gente no Google
-          </p>
+          <h2 className="font-display text-2xl md:text-3xl font-bold text-foreground">
+            O que dizem nossos clientes
+          </h2>
           <div className="divider-gold w-24 mx-auto mt-4" />
         </div>
 
-        <div
-          className="relative overflow-hidden w-full"
-          style={{
-            maskImage:
-              "linear-gradient(to right, transparent 0, black 6%, black 94%, transparent 100%)",
-            WebkitMaskImage:
-              "linear-gradient(to right, transparent 0, black 6%, black 94%, transparent 100%)",
-          }}
-        >
-          <div className="flex w-max gap-6 animate-marquee-rtl hover:[animation-play-state:paused]">
-            {[...reviews, ...reviews].map((review, i) => (
-              <a
-                key={`${review.alt}-${i}`}
-                href="https://g.page/r/CUo3qbWOfID8EAE/review"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="shrink-0 w-[280px] md:w-[340px] flex items-center justify-center p-3 rounded-sm bg-card border border-border/50 hover:border-primary/50 transition-colors duration-300 group"
-              >
-                <img
-                  src={review.image}
-                  alt={review.alt}
-                  loading="eager"
-                  className="w-full h-auto rounded-sm object-contain group-hover:scale-[1.02] transition-transform duration-500"
-                />
-              </a>
-            ))}
-          </div>
-        </div>
+        <MediaCarousel label="Avaliações de clientes">
+          {reviews.map((review) => (
+            <a key={review.alt} href="https://g.page/r/CUo3qbWOfID8EAE/review" target="_blank" rel="noopener noreferrer" className="flex h-72 items-center justify-center p-2 rounded-sm bg-card border border-border hover:border-primary transition-colors">
+              <img src={review.image} alt={review.alt} loading="eager" decoding="async" width={340} height={280} className="w-full h-full object-contain" />
+            </a>
+          ))}
+        </MediaCarousel>
 
-        <div className="flex flex-col items-center mt-12 animate-fade-in-up" style={{ animationDelay: '0.5s', opacity: 0 }}>
+        <div className="flex flex-col items-center mt-10">
           <p className="font-display text-2xl md:text-3xl font-bold text-foreground mb-2 text-center">
             Nos avalie também
           </p>

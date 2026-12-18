@@ -1,3 +1,4 @@
+import MediaCarousel from "@/components/MediaCarousel";
 import p1 from "@/assets/pizza-new-1.webp";
 import p2 from "@/assets/pizza-new-2.webp";
 import p3 from "@/assets/pizza-new-3.webp";
@@ -24,41 +25,22 @@ const photos = [
 
 const PhotoGallery = () => {
   return (
-    <section id="fotos" className="py-20 bg-background">
+    <section id="fotos" className="py-14 md:py-20 bg-background">
       <div className="container mx-auto px-6">
         <div className="text-center mb-10">
-          <p className="font-display text-2xl md:text-3xl font-bold text-foreground">
+          <h2 className="font-display text-2xl md:text-3xl font-bold text-foreground">
             Nossas Pizzas
-          </p>
+          </h2>
           <div className="divider-gold w-24 mx-auto mt-4" />
         </div>
 
-        <div
-          className="relative overflow-hidden w-full"
-          style={{
-            maskImage:
-              "linear-gradient(to right, transparent 0, black 6%, black 94%, transparent 100%)",
-            WebkitMaskImage:
-              "linear-gradient(to right, transparent 0, black 6%, black 94%, transparent 100%)",
-          }}
-        >
-          <div className="flex w-max gap-6 animate-marquee-rtl hover:[animation-play-state:paused]">
-            {[...photos, ...photos].map((photo, i) => (
-              <div
-                key={`${photo.alt}-${i}`}
-                className="shrink-0 w-[260px] md:w-[320px] aspect-square rounded-sm overflow-hidden border border-border/50 hover:border-primary/50 transition-colors duration-300 group"
-              >
-                <img
-                  src={photo.src}
-                  alt={photo.alt}
-                  loading="eager"
-                  decoding="async"
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                />
-              </div>
-            ))}
-          </div>
-        </div>
+        <MediaCarousel label="Nossas Pizzas">
+          {photos.map((photo) => (
+            <div key={photo.alt} className="aspect-square overflow-hidden rounded-sm border border-border bg-card">
+              <img src={photo.src} alt={photo.alt} loading="eager" decoding="async" width={400} height={400} className="w-full h-full object-cover" />
+            </div>
+          ))}
+        </MediaCarousel>
       </div>
     </section>
   );

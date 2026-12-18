@@ -1,5 +1,17 @@
 export const WHATSAPP_NUMBER = "5593992079482";
 export const PHONE_DISPLAY = "(93) 99207-9482";
+export const SECONDARY_WHATSAPP_NUMBER = "5593992162374";
+export const SECONDARY_PHONE_DISPLAY = "(93) 99216-2374";
+
+export const PIZZA_SIZES = [
+  { name: "Pizza Pequena", slices: 4, flavors: 1, price: 28, startingFrom: true },
+  { name: "Pizza Média", slices: 6, flavors: 2, price: 38, startingFrom: true },
+  { name: "Pizza Grande", slices: 8, flavors: 2, price: 53, startingFrom: true },
+  { name: "Pizza Grande 4 Estações", slices: 8, flavors: 4, price: 80, startingFrom: false },
+] as const;
+
+export const LOYALTY_COUPONS_REQUIRED = 10;
+export const getSecondaryWhatsAppLink = () => `https://wa.me/${SECONDARY_WHATSAPP_NUMBER}?${new URLSearchParams({ text: "Olá! Gostaria de atendimento." })}`;
 
 export const BUSINESS_HOURS = {
   openDays: [2, 3, 4, 5, 6, 0],

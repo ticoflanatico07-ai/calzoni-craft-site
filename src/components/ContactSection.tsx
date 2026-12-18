@@ -1,5 +1,5 @@
 import { MapPin, Clock } from "lucide-react";
-import { BUSINESS_HOURS, getWhatsAppLink, PHONE_DISPLAY } from "@/lib/constants";
+import { BUSINESS_HOURS, getWhatsAppLink, PHONE_DISPLAY, getSecondaryWhatsAppLink, SECONDARY_PHONE_DISPLAY } from "@/lib/constants";
 
 const WhatsAppLogo = ({ className = "w-6 h-6" }: { className?: string }) => (
   <svg viewBox="0 0 24 24" className={className} fill="currentColor">
@@ -22,10 +22,10 @@ const FacebookLogo = ({ className = "w-6 h-6" }: { className?: string }) => (
 const contactItems = [
   {
     icon: <MapPin size={22} strokeWidth={1.5} />,
-    iconBg: "bg-[#FF6B6B]",
+    iconBg: "bg-destructive",
     title: "📍 Endereço",
     content: (
-      <p className="font-body text-muted-foreground text-sm leading-relaxed">
+      <p className="font-body text-foreground/80 text-base leading-relaxed">
         Rua das Flores, 737 — Cidade Nova<br />
         Itaituba — PA
       </p>
@@ -33,10 +33,10 @@ const contactItems = [
   },
   {
     icon: <Clock size={22} strokeWidth={1.5} />,
-    iconBg: "bg-[#FFD93D]",
+    iconBg: "bg-primary",
     title: "⏰ Horário",
     content: (
-      <p className="font-body text-muted-foreground text-sm leading-relaxed">
+      <p className="font-body text-foreground/80 text-base leading-relaxed">
         🗓️ {BUSINESS_HOURS.openDaysLabel}: {BUSINESS_HOURS.openingTime} às {BUSINESS_HOURS.closingTime}<br />
         ❌ {BUSINESS_HOURS.closedDayLabel}: Fechado
       </p>
@@ -44,29 +44,34 @@ const contactItems = [
   },
   {
     icon: <WhatsAppLogo className="w-5 h-5" />,
-    iconBg: "bg-[#25D366]",
+    iconBg: "bg-primary",
     title: "💬 WhatsApp",
       content: (
+        <div className="space-y-3">
         <a
           href={getWhatsAppLink("contact_section")}
           target="_blank"
           rel="noopener noreferrer"
-          className="font-body text-muted-foreground text-sm leading-relaxed hover:text-[#25D366] transition-colors"
+          className="font-body text-foreground/80 text-base leading-relaxed hover:text-primary transition-colors"
         >
-          📞 {PHONE_DISPLAY}
+          Pedidos pelo robô (principal):<br />{PHONE_DISPLAY}
         </a>
+        <a href={getSecondaryWhatsAppLink()} target="_blank" rel="noopener noreferrer" className="block font-body text-foreground/80 text-base leading-relaxed hover:text-primary transition-colors">
+          Outro atendimento:<br />{SECONDARY_PHONE_DISPLAY}
+        </a>
+        </div>
       ),
   },
   {
     icon: <InstagramLogo className="w-5 h-5" />,
-    iconBg: "bg-gradient-to-tr from-[#F58529] via-[#DD2A7B] to-[#8134AF]",
+    iconBg: "bg-destructive",
     title: "📸 Instagram",
     content: (
       <a
         href="https://www.instagram.com/calzonidelivery?igsh=Y25rcWFxcmVjbHAz&utm_source=qr"
         target="_blank"
         rel="noopener noreferrer"
-        className="font-body text-muted-foreground text-sm leading-relaxed hover:text-[#DD2A7B] transition-colors"
+        className="font-body text-foreground/80 text-base leading-relaxed hover:text-primary transition-colors"
       >
         @calzonidelivery
       </a>
@@ -74,14 +79,14 @@ const contactItems = [
   },
   {
     icon: <FacebookLogo className="w-5 h-5" />,
-    iconBg: "bg-[#1877F2]",
+    iconBg: "bg-primary",
     title: "👍 Facebook",
     content: (
       <a
         href="https://www.facebook.com/share/18dfy1H3J9/?mibextid=wwXIfr"
         target="_blank"
         rel="noopener noreferrer"
-        className="font-body text-muted-foreground text-sm leading-relaxed hover:text-[#1877F2] transition-colors"
+        className="font-body text-foreground/80 text-base leading-relaxed hover:text-primary transition-colors"
       >
         Calzoni Pizzaria
       </a>
@@ -91,7 +96,7 @@ const contactItems = [
 
 const ContactSection = () => {
   return (
-    <section id="contato" className="py-24 bg-background">
+    <section id="contato" className="py-14 md:py-20 bg-background">
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
           <p className="font-body text-sm tracking-[0.4em] uppercase text-primary mb-4">
@@ -109,10 +114,10 @@ const ContactSection = () => {
             {contactItems.map((item, index) => (
               <div
                 key={index}
-                className="group flex items-start gap-4 p-4 rounded-xl bg-card/40 border border-border/30 backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:border-primary/20 hover:bg-card/60"
+                className="group flex items-start gap-4 p-4 rounded-md bg-card/40 border border-border/30 backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:border-primary/20 hover:bg-card/60"
               >
                 <div
-                  className={`flex-shrink-0 w-12 h-12 rounded-full ${item.iconBg} flex items-center justify-center text-white shadow-lg transition-transform duration-300 group-hover:scale-110`}
+                  className={`flex-shrink-0 w-12 h-12 rounded-full ${item.iconBg} flex items-center justify-center text-primary-foreground shadow-lg transition-transform duration-300 group-hover:scale-110`}
                 >
                   {item.icon}
                 </div>

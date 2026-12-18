@@ -1,13 +1,13 @@
 import heroPizza from "@/assets/hero-pizza.webp";
 import logoCalzoni from "@/assets/logo-calzoni-natal.webp";
-import cupomFidelidade from "@/assets/cupom-fidelidade.webp";
+
 import { trackOrderClick } from "@/lib/analytics";
 import { ANOTAAI_LINK } from "@/lib/constants";
 
 
 const HeroSection = () => {
   return (
-    <section id="inicio" className="relative min-h-screen flex items-center justify-center overflow-hidden pb-0 mb-0">
+    <section id="inicio" className="relative min-h-[85svh] flex items-center justify-center overflow-hidden pb-12 mb-0">
       {/* Background image */}
       <div className="absolute inset-0">
         <img
@@ -23,14 +23,14 @@ const HeroSection = () => {
         <div className="relative w-48 sm:w-56 md:w-64 mx-auto mb-8 mt-16 sm:mt-20 md:mt-24">
           {/* Steam effect */}
           <div className="absolute -top-24 left-1/2 -translate-x-1/2 w-[130%] h-32 pointer-events-none z-20 animate-steam-fade">
-            <div className="absolute left-[15%] bottom-0 w-5 h-20 rounded-full bg-white/40 blur-md animate-steam-rise" style={{ animationDelay: '0s' }} />
-            <div className="absolute left-[28%] bottom-0 w-6 h-24 rounded-full bg-white/35 blur-lg animate-steam-rise" style={{ animationDelay: '0.4s' }} />
-            <div className="absolute left-[42%] bottom-0 w-5 h-22 rounded-full bg-white/40 blur-md animate-steam-rise" style={{ animationDelay: '0.2s' }} />
-            <div className="absolute left-[55%] bottom-0 w-7 h-26 rounded-full bg-white/35 blur-lg animate-steam-rise" style={{ animationDelay: '0.6s' }} />
-            <div className="absolute left-[68%] bottom-0 w-5 h-20 rounded-full bg-white/40 blur-md animate-steam-rise" style={{ animationDelay: '0.1s' }} />
-            <div className="absolute left-[80%] bottom-0 w-6 h-22 rounded-full bg-white/35 blur-lg animate-steam-rise" style={{ animationDelay: '0.45s' }} />
-            <div className="absolute left-[35%] bottom-0 w-4 h-18 rounded-full bg-white/30 blur-xl animate-steam-rise" style={{ animationDelay: '0.7s' }} />
-            <div className="absolute left-[60%] bottom-0 w-4 h-18 rounded-full bg-white/30 blur-xl animate-steam-rise" style={{ animationDelay: '0.35s' }} />
+            <div className="absolute left-[15%] bottom-0 w-5 h-20 rounded-full bg-foreground/40 blur-md animate-steam-rise" style={{ animationDelay: '0s' }} />
+            <div className="absolute left-[28%] bottom-0 w-6 h-24 rounded-full bg-foreground/35 blur-lg animate-steam-rise" style={{ animationDelay: '0.4s' }} />
+            <div className="absolute left-[42%] bottom-0 w-5 h-22 rounded-full bg-foreground/40 blur-md animate-steam-rise" style={{ animationDelay: '0.2s' }} />
+            <div className="absolute left-[55%] bottom-0 w-7 h-26 rounded-full bg-foreground/35 blur-lg animate-steam-rise" style={{ animationDelay: '0.6s' }} />
+            <div className="absolute left-[68%] bottom-0 w-5 h-20 rounded-full bg-foreground/40 blur-md animate-steam-rise" style={{ animationDelay: '0.1s' }} />
+            <div className="absolute left-[80%] bottom-0 w-6 h-22 rounded-full bg-foreground/35 blur-lg animate-steam-rise" style={{ animationDelay: '0.45s' }} />
+            <div className="absolute left-[35%] bottom-0 w-4 h-18 rounded-full bg-foreground/30 blur-xl animate-steam-rise" style={{ animationDelay: '0.7s' }} />
+            <div className="absolute left-[60%] bottom-0 w-4 h-18 rounded-full bg-foreground/30 blur-xl animate-steam-rise" style={{ animationDelay: '0.35s' }} />
           </div>
           <div className="animate-logo-3d rounded-2xl overflow-hidden border border-primary/20">
             <img
@@ -66,20 +66,7 @@ const HeroSection = () => {
               <path d="m19 12-7 7-7-7" />
             </svg>
           </a>
-          <div className="mt-4 flex flex-col items-center gap-3">
-            <img
-              src={cupomFidelidade}
-              alt="Campanha Cupom Fidelidade Calzoni"
-              width={576}
-              height={720}
-              className="w-56 sm:w-64 md:w-72 rounded-lg border border-primary/20 shadow-lg shadow-black/40"
-              loading="lazy"
-              decoding="async"
-            />
-            <p className="font-display text-sm sm:text-base md:text-xl font-bold text-white text-center drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)] leading-tight px-2">
-              Junte 10 cupons e ganhe uma pizza Grande
-            </p>
-          </div>
+
         </div>
       </div>
     </section>
