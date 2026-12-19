@@ -1,6 +1,6 @@
 # Melhorias Calzoni
 - [x] Atualizar todos os pedidos para o endereço aprovado sem parâmetros.
-- [x] Aplicar fundo branco, texto escuro e destaques vermelho/amarelo em todas as seções.
+- [x] Restaurar fundo preto/escuro e texto claro, mantendo os destaques da Calzoni.
 - [x] Centralizar margens e conferir menu, carrosséis e pedidos no celular.
 - [x] Corrigir carrosséis de fotos e avaliações.
 - [x] Menu mobile sólido e âncoras corretas.
