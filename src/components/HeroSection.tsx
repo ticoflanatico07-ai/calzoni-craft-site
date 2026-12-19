@@ -7,20 +7,11 @@ import { ANOTAAI_LINK } from "@/lib/constants";
 
 const HeroSection = () => {
   return (
-    <section id="inicio" className="relative min-h-[85svh] flex items-center justify-center overflow-hidden pb-12 mb-0">
-      {/* Background image */}
-      <div className="absolute inset-0">
-        <img
-          src={heroPizza}
-          alt="Pizza artesanal Calzoni"
-          className="w-full h-full object-cover"
-        />
-        <div className="absolute inset-0 bg-gradient-to-b from-background/80 via-background/60 to-background" />
-      </div>
+    <section id="inicio" className="relative min-h-[85svh] flex items-center justify-center overflow-hidden pb-12 mb-0 bg-background">
 
       {/* Content */}
-      <div className="relative z-10 text-center px-6 max-w-3xl mx-auto">
-        <div className="relative w-48 sm:w-56 md:w-64 mx-auto mb-8 mt-16 sm:mt-20 md:mt-24">
+      <div className="relative z-10 text-center px-2 sm:px-6 max-w-3xl mx-auto">
+        <div className="relative w-48 max-w-full sm:w-56 md:w-64 mx-auto mb-8 mt-24 sm:mt-20 md:mt-24">
           {/* Steam effect */}
           <div className="absolute -top-24 left-1/2 -translate-x-1/2 w-[130%] h-32 pointer-events-none z-20 animate-steam-fade">
             <div className="absolute left-[15%] bottom-0 w-5 h-20 rounded-full bg-foreground/40 blur-md animate-steam-rise" style={{ animationDelay: '0s' }} />
@@ -40,6 +31,7 @@ const HeroSection = () => {
             />
           </div>
         </div>
+        <img src={heroPizza} alt="Pizza artesanal Calzoni" className="w-full max-w-xl aspect-[2/1] object-cover rounded-lg mx-auto mb-6" />
         <p
           className="font-body text-foreground/70 text-lg md:text-xl max-w-xl mx-auto mb-10 animate-fade-in-up"
           style={{ animationDelay: "0.6s", opacity: 0 }}

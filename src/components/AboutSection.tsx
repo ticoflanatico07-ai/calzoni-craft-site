@@ -27,7 +27,7 @@ const reviews = [
 const AboutSection = () => {
   return (
     <section id="avaliacoes" className="py-14 md:py-20 bg-secondary">
-      <div className="container mx-auto px-6">
+      <div className="container mx-auto px-2 sm:px-6">
         <div className="text-center mb-8">
           <h2 className="font-display text-2xl md:text-3xl font-bold text-foreground">
             O que dizem nossos clientes
@@ -54,12 +54,12 @@ const AboutSection = () => {
             href="https://g.page/r/CUo3qbWOfID8EAE/review"
             target="_blank"
             rel="noopener noreferrer"
-            className="bg-card border border-border/50 hover:border-primary/30 transition-all duration-500 rounded-sm p-4 inline-block"
+            className="bg-card border border-border/50 hover:border-primary/30 transition-all duration-500 rounded-sm p-4 inline-block max-w-full"
           >
             <img
               src={qrcodeAvaliacao}
               alt="QR Code para avaliação no Google"
-              className="w-48 h-48 object-contain"
+              className="w-48 max-w-full h-auto aspect-square object-contain"
             />
           </a>
           <a

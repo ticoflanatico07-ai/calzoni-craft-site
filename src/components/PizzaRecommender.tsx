@@ -39,7 +39,7 @@ const PizzaRecommender = () => {
   };
 
   return (
-    <section id="recomendacao" className="py-20 px-6 bg-background">
+    <section id="recomendacao" className="py-20 px-2 sm:px-6 bg-background">
       <div className="max-w-3xl mx-auto text-center">
         <p className="font-body text-primary text-sm tracking-widest uppercase mb-3">Feito para você</p>
         <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground mb-4">Descubra sua pizza ideal</h2>
@@ -71,7 +71,7 @@ const PizzaRecommender = () => {
           maxLength={600}
           rows={3}
           placeholder="Ex: adoro catupiry, não gosto de cebola e sou alérgico a camarão..."
-          className="w-full rounded-md bg-card border border-primary/20 p-4 font-body text-foreground placeholder:text-foreground/40 focus:outline-none focus:border-primary mb-6"
+          className="w-full rounded-md bg-card border border-primary/20 p-4 font-body text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-primary mb-6"
         />
 
         <button
@@ -92,7 +92,7 @@ const PizzaRecommender = () => {
               <div key={r.sabor + r.formato} className="rounded-lg border border-primary/20 bg-card p-5">
                 <span className="font-body text-xs tracking-widest uppercase text-primary">{r.formato}</span>
                 <h3 className="font-display text-xl font-bold text-foreground mt-1 mb-2">{r.sabor}</h3>
-                <p className="font-body text-xs text-foreground/50 mb-3">{r.ingredientes}</p>
+                <p className="font-body text-xs text-muted-foreground mb-3">{r.ingredientes}</p>
                 <p className="font-body text-sm text-foreground/80">{r.motivo}</p>
               </div>
             ))}

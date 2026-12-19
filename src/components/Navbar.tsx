@@ -29,7 +29,7 @@ const Navbar = () => {
   );
 
   return (
-    <nav aria-label="Navegação principal" className={`fixed top-0 left-0 right-16 md:right-24 z-50 transition-colors border-b ${isMobileOpen || isScrolled ? "bg-background border-border" : "bg-background/90 border-transparent"}`}>
+    <nav aria-label="Navegação principal" className={`fixed top-0 left-0 right-0 md:left-24 md:right-24 z-50 transition-colors border-b bg-background ${isMobileOpen || isScrolled ? "border-border" : "border-transparent"}`}>
       <div className="container mx-auto flex items-center justify-between gap-2 px-4 py-3">
         <a href="#inicio" aria-label="Calzoni — início"><img src={logoCalzoni} alt="Calzoni Pizzaria" className="h-11 w-auto rounded-md" /></a>
         <ul className="hidden lg:flex items-center gap-6">{navItems.map((item) => <li key={item.label}>{navigationLink(item)}</li>)}</ul>

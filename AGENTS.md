@@ -3,4 +3,4 @@
 
 - Use the shared Embla-based MediaCarousel for photos and review images rather than oversized CSS marquees, to keep media visible and swipeable on mobile.
 - Keep approved size prices, contacts and loyalty quantities in constants.ts with rule tests, so presentation uses one source of truth.
-- Reserve a right-hand content gutter matching the fixed WhatsApp control and hide its mascot on mobile, so floating controls never cover page text.
+- Reserve balanced side gutters matching the fixed WhatsApp control and hide its mascot on mobile, so the page stays centered and controls do not cover content.

@@ -30,7 +30,7 @@ describe("approved pizza sizes and prices", () => {
 
 describe("contact and ordering rules", () => {
   it("preserves the exact Anota AI order destination", () => {
-    expect(ANOTAAI_LINK).toBe("https://pedido.anota.ai/loja/anotaai-calzoni-pizzaria?f=msa");
+    expect(ANOTAAI_LINK).toBe("https://pedido.anota.ai/loja/anotaai-calzoni-pizzaria");
   });
   it("uses the main robot number for the floating WhatsApp button", () => {
     expect(new URL(getWhatsAppLink("floating_button")).pathname).toBe("/5593992079482");

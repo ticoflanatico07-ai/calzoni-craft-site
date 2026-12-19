@@ -6,7 +6,7 @@ import { trackOrderClick } from "@/lib/analytics";
 export function SizesSection() {
   return (
     <section id="cardapio" className="py-16 md:py-20 bg-secondary">
-      <div className="container mx-auto px-6 max-w-4xl">
+      <div className="container mx-auto px-2 sm:px-6 max-w-4xl">
         <h2 className="font-display text-3xl md:text-4xl text-center font-bold mb-8">Tamanhos e preços</h2>
         <div className="divide-y divide-border border-y border-border">
           {PIZZA_SIZES.map((pizza) => (
@@ -25,7 +25,7 @@ export function SizesSection() {
 export function CalzoneSection() {
   return (
     <section className="py-16 bg-background border-b border-border">
-      <div className="container mx-auto px-6 max-w-4xl text-center">
+      <div className="container mx-auto px-2 sm:px-6 max-w-4xl text-center">
         <Pizza className="text-primary w-10 h-10 mx-auto mb-4" aria-hidden="true" />
         <p className="text-primary font-semibold uppercase text-sm mb-3">Acabou de chegar</p>
         <h2 className="font-display text-3xl md:text-4xl font-bold">Novidade: pizza Calzone</h2>
@@ -39,7 +39,7 @@ export function CalzoneSection() {
 export function LoyaltySection() {
   return (
     <section id="fidelidade" className="py-14 bg-secondary">
-      <div className="container mx-auto px-6 max-w-3xl text-center">
+      <div className="container mx-auto px-2 sm:px-6 max-w-3xl text-center">
         <Gift className="w-8 h-8 text-primary mx-auto mb-4" aria-hidden="true" />
         <h2 className="font-display text-3xl font-bold mb-5">Cupom fidelidade</h2>
         <p className="text-lg md:text-xl leading-relaxed">Junte <strong className="text-primary">{LOYALTY_COUPONS_REQUIRED} cupons das pizzas grandes</strong> e ganhe <strong className="text-primary">uma pizza grande grátis</strong>.</p>
@@ -53,7 +53,7 @@ export function LoyaltySection() {
 export function StorySection() {
   return (
     <section id="sobre" className="py-16 md:py-20 bg-background">
-      <div className="container mx-auto px-6 max-w-3xl text-center">
+      <div className="container mx-auto px-2 sm:px-6 max-w-3xl text-center">
         <h2 className="font-display text-3xl md:text-4xl font-bold mb-5">Sobre a Calzoni</h2>
         <p className="text-lg text-foreground/80 leading-relaxed">A Calzoni é uma pizzaria de Itaituba, com massa artesanal e ingredientes selecionados. Cada pizza é preparada para tornar os momentos à mesa ainda mais especiais.</p>
         <p className="font-display text-2xl md:text-3xl text-primary mt-6">Sabor que reúne a família!</p>

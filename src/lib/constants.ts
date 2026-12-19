@@ -23,7 +23,7 @@ export const BUSINESS_HOURS = {
 } as const;
 
 /** Cardápio digital (Anota Aí) usado nos botões "Peça Agora" */
-export const ANOTAAI_LINK = "https://pedido.anota.ai/loja/anotaai-calzoni-pizzaria?f=msa";
+export const ANOTAAI_LINK = "https://pedido.anota.ai/loja/anotaai-calzoni-pizzaria";
 
 export type WhatsAppSource =
   | "hero"

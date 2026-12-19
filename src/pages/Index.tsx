@@ -10,7 +10,7 @@ import { SizesSection, CalzoneSection, LoyaltySection, StorySection } from "@/co
 
 const Index = () => {
   return (
-    <div className="min-h-screen bg-background pr-16 md:pr-24">
+    <div className="calzoni-page min-h-screen bg-background px-14 md:px-24">
       <Navbar />
       <HeroSection />
       <PhotoGallery />
