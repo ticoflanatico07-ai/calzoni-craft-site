@@ -1,5 +1,6 @@
 # Melhorias Calzoni
 - [x] Retirar o centralizado e alinhar o conteúdo à esquerda em todas as seções.
+- [x] Devolver o centralizado só ao topo (logo, foto e botões); seções abaixo continuam à esquerda.
 - [x] Atualizar todos os pedidos para o endereço aprovado sem parâmetros.
 - [x] Restaurar fundo preto/escuro e texto claro, mantendo os destaques da Calzoni.
 - [x] Centralizar margens e conferir menu, carrosséis e pedidos no celular.
