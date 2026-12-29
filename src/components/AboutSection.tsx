@@ -27,12 +27,12 @@ const reviews = [
 const AboutSection = () => {
   return (
     <section id="avaliacoes" className="py-14 md:py-20 bg-secondary">
-      <div className="container mx-auto px-2 sm:px-6">
-        <div className="text-center mb-8">
+      <div className="container px-2 sm:px-6">
+        <div className="mb-8">
           <h2 className="font-display text-2xl md:text-3xl font-bold text-foreground">
             O que dizem nossos clientes
           </h2>
-          <div className="divider-gold w-24 mx-auto mt-4" />
+          <div className="divider-gold w-24 mt-4" />
         </div>
 
         <MediaCarousel label="Avaliações de clientes">
@@ -43,11 +43,11 @@ const AboutSection = () => {
           ))}
         </MediaCarousel>
 
-        <div className="flex flex-col items-center mt-10">
-          <p className="font-display text-2xl md:text-3xl font-bold text-foreground mb-2 text-center">
+        <div className="flex flex-col items-start mt-10">
+          <p className="font-display text-2xl md:text-3xl font-bold text-foreground mb-2">
             Nos avalie também
           </p>
-          <p className="text-2xl md:text-3xl mb-4 text-center">
+          <p className="text-2xl md:text-3xl mb-4">
             ⭐⭐⭐⭐⭐
           </p>
           <a

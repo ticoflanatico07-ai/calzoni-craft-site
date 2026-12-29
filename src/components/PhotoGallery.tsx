@@ -26,12 +26,12 @@ const photos = [
 const PhotoGallery = () => {
   return (
     <section id="fotos" className="py-14 md:py-20 bg-background">
-      <div className="container mx-auto px-2 sm:px-6">
-        <div className="text-center mb-10">
+      <div className="container px-2 sm:px-6">
+        <div className="mb-10">
           <h2 className="font-display text-2xl md:text-3xl font-bold text-foreground">
             Nossas Pizzas
           </h2>
-          <div className="divider-gold w-24 mx-auto mt-4" />
+          <div className="divider-gold w-24 mt-4" />
         </div>
 
         <MediaCarousel label="Nossas Pizzas">

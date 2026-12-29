@@ -40,14 +40,14 @@ const PizzaRecommender = () => {
 
   return (
     <section id="recomendacao" className="py-20 px-2 sm:px-6 bg-background">
-      <div className="max-w-3xl mx-auto text-center">
+      <div className="max-w-3xl">
         <p className="font-body text-primary text-sm tracking-widest uppercase mb-3">Feito para você</p>
         <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground mb-4">Descubra sua pizza ideal</h2>
         <p className="font-body text-foreground/70 mb-8">
           Conte seus gostos e restrições e nossa inteligência artificial sugere as melhores pizzas e calzones do nosso cardápio.
         </p>
 
-        <div className="flex flex-wrap justify-center gap-2 mb-6">
+        <div className="flex flex-wrap gap-2 mb-6">
           {OPCOES.map((o) => (
             <button
               key={o}

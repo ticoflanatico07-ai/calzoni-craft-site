@@ -21,7 +21,7 @@ export default function MediaCarousel({ label, children }: { label: string; chil
         <CarouselContent>
           {children.map((child, index) => <CarouselItem key={index} className="basis-[90%] sm:basis-1/2 lg:basis-1/3">{child}</CarouselItem>)}
         </CarouselContent>
-        <div className="mt-5 flex justify-center gap-3">
+        <div className="mt-5 flex gap-3">
           <CarouselPrevious className="static translate-x-0 translate-y-0 h-11 w-11" aria-label={`Anterior: ${label}`} title="Anterior" />
           <CarouselNext className="static translate-x-0 translate-y-0 h-11 w-11" aria-label={`Próximo: ${label}`} title="Próximo" />
         </div>

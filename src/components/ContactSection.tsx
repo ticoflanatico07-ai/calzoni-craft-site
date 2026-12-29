@@ -97,24 +97,24 @@ const contactItems = [
 const ContactSection = () => {
   return (
     <section id="contato" className="py-14 md:py-20 bg-background">
-      <div className="container mx-auto px-2 sm:px-6">
-        <div className="text-center mb-16">
+      <div className="container px-2 sm:px-6">
+        <div className="mb-16">
           <p className="font-body text-sm tracking-[0.4em] uppercase text-primary mb-4">
             Visite-nos
           </p>
           <h2 className="font-display text-4xl md:text-5xl font-bold text-foreground mb-4">
             Contato
           </h2>
-          <div className="divider-gold w-24 mx-auto" />
+          <div className="divider-gold w-24" />
         </div>
 
-        <div className="grid md:grid-cols-2 gap-12 max-w-4xl mx-auto">
+        <div className="grid md:grid-cols-2 gap-12 max-w-4xl">
           {/* Info Cards */}
           <div className="space-y-4">
             {contactItems.map((item, index) => (
               <div
                 key={index}
-                className="group flex flex-col items-center text-center sm:flex-row sm:items-start sm:text-left gap-4 p-4 rounded-md bg-card/40 border border-border/30 backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:border-primary/20 hover:bg-card/60"
+                className="group flex flex-row items-start gap-4 p-4 rounded-md bg-card/40 border border-border/30 backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:border-primary/20 hover:bg-card/60"
               >
                 <div
                   className={`flex-shrink-0 w-12 h-12 rounded-full ${item.iconBg} flex items-center justify-center text-destructive-foreground shadow-lg transition-transform duration-300 group-hover:scale-110`}
